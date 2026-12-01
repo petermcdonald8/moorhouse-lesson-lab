@@ -1,10 +1,12 @@
-# H5P Lesson Drafter
+# Moorhouse Lesson Lab
 
-Turns lecturette transcripts into a draft H5P lesson form (PowerPoint), then converts it into an H5P Course Presentation.
+Turns lecture recordings (lecturettes or a full recorded lecture) into interactive H5P lessons: it drafts an editable lesson form (PowerPoint), then converts it into an H5P Course Presentation.
 
-Open the page, click **Load muscle physiology demo** to try it, or fill in your own lesson.
-
-- `index.html`: the drafter and converter page
+- `index.html`: homepage, explaining the tool, with the two starting options and examples
+- `lab.html`: the tool. `lab.html?mode=lecturettes` for several short recordings, `lab.html?mode=lecture` for one full recorded lecture (suggests cut points and gives a cut list)
 - `template.pptx`: the lesson form template (also built into the page)
+- `examples/`: example images for the homepage
+
+Each tool page has a demo button to try it without your own transcripts.
 
 An independent tool, not an official University or H5P product.
